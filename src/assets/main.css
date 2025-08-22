@@ -1,0 +1,14 @@
+@import './base.css';
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+#viewer {
+    width:100%;
+    height:600px;
+    background-color: red;
+}
