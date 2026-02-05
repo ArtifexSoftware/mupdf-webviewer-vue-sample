@@ -1,16 +1,11 @@
-
-
-<script setup lang="ts">
-import PDFViewer from './components/PDFViewer.vue'
-
-</script>
+<script setup></script>
 
 <template>
-  <main>
-    <h1>Welcome to PDFViewer with Vue</h1>
-
-    <PDFViewer />
-  </main>
+  <div id="viewer"></div>
 </template>
 
-
+<style scoped>
+  #viewer {
+    height: 100%;
+  }
+</style>
